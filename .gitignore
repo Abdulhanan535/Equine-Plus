@@ -1,0 +1,37 @@
+# Gradle
+.gradle/
+build/
+bin/
+out/
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# MCreator
+.mcreator/
+run/
+start/
+*.lock
+
+# Java
+*.class
+*.jar
+# Allow jars in specific folders if needed, but default ignore
+!src/**/lib/*.jar
+
+# System
+thumbs.db
+.DS_Store
+
+# Temporary
+*.log
+*.tmp

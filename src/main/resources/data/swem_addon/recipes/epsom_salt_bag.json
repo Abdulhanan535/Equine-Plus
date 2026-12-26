@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    "SS",
+    "BB"
+  ],
+  "key": {
+    "S": { "item": "minecraft:sand" },
+    "B": { "item": "minecraft:glass_bottle" }
+  },
+  "result": {
+    "item": "swem_addon:epsom_salt_bag",
+    "count": 1
+  }
+}

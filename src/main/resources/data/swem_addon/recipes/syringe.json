@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    "   ",
+    "   ",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:glass_bottle" }
+  },
+  "result": {
+    "item": "swem_addon:syringe",
+    "count": 1
+  }
+}

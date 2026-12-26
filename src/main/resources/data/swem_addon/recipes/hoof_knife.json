@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    "N  ",
+    " S ",
+    "  S"
+  ],
+  "key": {
+    "N": { "item": "minecraft:iron_nugget" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "swem_addon:hoof_knife",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    "  N",
+    " I ",
+    "I  "
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "N": { "item": "minecraft:iron_nugget" }
+  },
+  "result": {
+    "item": "swem_addon:nippers",
+    "count": 1
+  }
+}

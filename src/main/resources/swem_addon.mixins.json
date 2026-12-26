@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.gojo.swemaddon.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "swem_addon.refmap.json",
+  "mixins": [
+    "ItemMaxStackSizeMixin"
+  ],
+  "client": [
+    "HorseInventoryScreenMixin",
+    "HorseInventoryScreenAccessor",
+    "ItemDurabilityBarMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

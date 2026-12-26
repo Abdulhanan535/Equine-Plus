@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    " A ",
+    "ATA",
+    " A "
+  ],
+  "key": {
+    "A": { "item": "minecraft:golden_apple" },
+    "T": { "item": "minecraft:totem_of_undying" }
+  },
+  "result": {
+    "item": "swem_addon:eternal_wellness_token",
+    "count": 1
+  }
+}

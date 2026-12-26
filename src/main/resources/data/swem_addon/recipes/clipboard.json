@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    "SS ",
+    "SS ",
+    "SS "
+  ],
+  "key": {
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "swem_addon:clipboard",
+    "count": 1
+  }
+}

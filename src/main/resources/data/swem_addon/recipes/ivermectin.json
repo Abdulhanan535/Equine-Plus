@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "ingredients": [
+    { "item": "swem_addon:syringe" },
+    { "item": "swem:spray_fly" }
+  ],
+  "result": {
+    "item": "swem_addon:ivermectin",
+    "count": 1
+  }
+}

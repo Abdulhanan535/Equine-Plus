@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    "KKK",
+    "KBK",
+    "KKK"
+  ],
+  "key": {
+    "K": { "item": "minecraft:dried_kelp" },
+    "B": { "item": "minecraft:water_bucket" }
+  },
+  "result": {
+    "item": "swem_addon:ice_pack",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    "ABC",
+    " S "
+  ],
+  "key": {
+    "A": { "item": "swem_addon:antibiotics_pills" },
+    "B": { "item": "swem_addon:anti_inflammatory_pills" },
+    "C": { "item": "swem_addon:pain_relief_pills" },
+    "S": { "item": "swem_addon:syringe" }
+  },
+  "result": {
+    "item": "swem_addon:instant_health_token",
+    "count": 1
+  }
+}

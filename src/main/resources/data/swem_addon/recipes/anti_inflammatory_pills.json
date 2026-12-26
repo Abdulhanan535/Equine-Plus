@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "ingredients": [
+    { "item": "minecraft:glass_bottle" },
+    { "item": "minecraft:golden_apple" }
+  ],
+  "result": {
+    "item": "swem_addon:anti_inflammatory_pills",
+    "count": 1
+  }
+}

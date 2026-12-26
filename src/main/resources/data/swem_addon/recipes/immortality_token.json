@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    " C ",
+    "CTC",
+    " C "
+  ],
+  "key": {
+    "C": { "item": "minecraft:golden_carrot" },
+    "T": { "item": "minecraft:totem_of_undying" }
+  },
+  "result": {
+    "item": "swem_addon:immortality_token",
+    "count": 1
+  }
+}

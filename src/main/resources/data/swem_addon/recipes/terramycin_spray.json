@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    " S ",
+    "SBS",
+    " S "
+  ],
+  "key": {
+    "S": { "item": "minecraft:sunflower" },
+    "B": { "item": "minecraft:glass_bottle" }
+  },
+  "result": {
+    "item": "swem_addon:terramycin_spray",
+    "count": 1
+  }
+}

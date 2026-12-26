@@ -1,0 +1,6 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "swem_addon:item/pain_relief_pills"
+    }
+}

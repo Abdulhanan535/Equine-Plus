@@ -1,0 +1,171 @@
+D
+Profile Image
+
+Melbee
+Jun 23, 8:44 PM
+
+ADDITIONS:
+Tab Updates (more below)
+New items, pincers and hammer. References below
+Toe Length: Horse's hooves will now have a "toe length" that shows when they need to be trimmed. They should have their hooves trimmed every 30 days!
+Shoes: Horse's will now have shoes that can either give them a slight boost or help with their illnesses.
+
+CHANGES:
+Stackable items (basically everything should become stackable to 64, currently you can't stack anything). Is there also a way to make it stack "smartly"? So if a player uses an item in a stack, only ONE of those items will get used and come out of the stack. I've had some problems on my server with people brushing their horse with a stack of them....
+Option to change contagious radius in config
+Option to turn off horse invulnerability / not taking any damage in config (people want to kill their horses for some reason)
+Currently, horses with the Eternal Wellness token still need to be groomed to hide particles. Please make it so that even if they are not groomed, they will not show any dirty particles!
+When age is disabled in the config, the /swem horse trigger death command no longer works. I've heard some complaints from people who want to kill their horses LOL so can we make it so the death command is independent and works regardless of the age enable/disable?
+Change config for "enableGrooming" to "enableGroomingTick" -> grooming should now ALWAYS be enabled, but if grooming tick is disabled, the horses will no longer tick for grooming or show green particles if they are NOT groomed. Grooming should still be possible, but now there is also no limit so you can spam brush/hoofpick.
+Make the loyal speed/jump boost no longer have the pre-requisite of being ridden by the owner. It should be auto applied like the athletic buff.
+D
+Profile Image
+
+Melbee
+Jun 23, 8:44 PM
+
+BUG FIXES:
+The horse slowness effect when sick gets "left behind" when mod is removed, is there a way to fix this without having to redo a bunch of code?
+Durability bar does not appear for swem:brush (but it still works) - please add a durability bar if possible!
+Age values (0 0 0) do not work when setting them with the command. (the /swem horse age adult 0 0 0)
+Vet items suddenly disappear and expire instead of having a durability bar. Please add a durability bar to all treatment items, similar to the hoofpick! All new items and farrier items that have been added should also have a durability bar. Horse shoes are one-time use.
+Hoof pick and brush uses do not change with config. In the config, you can change how many brush/hoofpick uses you can get but it doesn't work in-game and stays at 7. Please fix this and also add the option to change durability of all vet and newer treatment items.
+
+Bugs where idk what is happening:
+So, I'm not too sure what's happening here, but for some reason illnesses have a treatment cooldown in some instances, but not in others. In my testing world, the treatments worked great. In a fresh installation, I was able to spam treatment and instantly cure without a cooldown. Do you mind looking into this?
+D
+Profile Image
+
+Melbee
+Jun 23, 8:45 PM
+
+CLIPBOARD USAGE
+When a user clicks a horse with the clipboard, they should get send a message with the horse's "information". The clipboard information should show as a big wall of text to the person clicking the horse with a clipboard
+Here's a list of the information they should see:
+
+Horse Name ID
+Tokens
+Gender
+Age
+Brand
+Diagnoses
+Symptoms
+Botulism Status (Protected + Timer/Unprotected)
+EHV Status (Protected + Timer/Unprotected)
+Influenza Status (Protected + Timer/Unprotected)
+Strangles Status (Protected + Timer/Unprotected)
+Tetanus Status (Protected + Timer/Unprotected)
+West_Nile status (Protected + Timer/Unprotected)
+Dewormer (Protected + Timer/Unprotected)
+Toe Length
+Shoes
+
+The example photo below is not as a chat but imagine how it'd look as one. The blue text is from the horse's gender. You can use any color! CLIPBOARD USAGE
+When a user clicks a horse with the clipboard, they should get send a message with the horse's "information". The clipboard information should show as a big wall of text to the person clicking the horse with a clipboard
+Here's a list of the information they should see:
+
+Horse Name ID
+Tokens
+Gender
+Age
+Brand
+Diagnoses
+Symptoms
+Botulism Status (Protected + Timer/Unprotected)
+EHV Status (Protected + Timer/Unprotected)
+Influenza Status (Protected + Timer/Unprotected)
+Strangles Status (Protected + Timer/Unprotected)
+Tetanus Status (Protected + Timer/Unprotected)
+West_Nile status (Protected + Timer/Unprotected)
+Dewormer (Protected + Timer/Unprotected)
+Toe Length
+Shoes
+
+The example photo below is not as a chat but imagine how it'd look as one. The blue text is from the horse's gender. You can use any color!
+
+image.png
+
+(20.95 MB)
+D
+Profile Image
+
+Melbee
+Jun 23, 8:45 PM
+
+VET GUI TAB OVERHAUL
+Tab 1: Regular SWEM horse info the one from the mod (Clipboard Icon)
+
+Tab 2: Equine+ Info Tab
+This'll include the ID, tokens, age, personality, and brand (Horseshoe Icon)
+
+Tab 3: Equine+ Vet stuff tab
+This'll include the ID, symptoms, illnesses, vaccines, wormer, toe length, and shoes (Syringe Icon).
+
+REF image for how I kinda want it to look with the tabs at the top:
+
+image.png
+
+(56.63 kB)
+D
+Profile Image
+
+Melbee
+Jun 23, 8:46 PM
+
+Illness changes & Additions with farrier tab + shoes
+New Shoe Types - EXACTLY LIKE VACCINES:
+All shoe textures should be the swem_addon:horse_shoe
+Racing Plates (speed buff if worn by NON athletic/loyal horses) - buff should be configurable in the config but default is same amount as athletic/loyal
+Keg Horseshoes (speed buff if worn by NON athletic/loyal horses) - buff should be configurable in the config but default is same amount as athletic/loyal
+Egg Bar Shoes (for white line/navicular) - if put on a healthy horse, they will have no effect
+Heart Bar Shoes (for laminitis) - if put on a healthy horse, they will have no effect
+
+Edited Illnesses:
+Arthritis may be completely prevented if a player uses an Ice Pack on their horse once a week.
+Laminitis should now also be treated by the horse wearing Heart Bar Shoes - no shoes even with anti-inflammatory pills means symptoms will show. (Remember Laminitis is not curable). Laminitis should still be completely random, but it may be completely prevented if a player uses an Ice Pack on their horse once a week.
+White Line should now also be treated by the horse wearing Egg Bar Shoes for 7 days ALONGSIDE the original 7 days of Thrush Buster.
+Navicular should now also be treated by the horse wearing Egg Bar Shoes - no shoes even with pain relief pills and injections means symptoms will show. (Remember Navicular is not curable).
+
+Shoeing/Trimming Process:
+To trim a horse's feet, here's the items the player needs to use in order:
+1. If the horse has shoes on, use pincers to remove
+2. Hoof knife to clear debris and trim down the sole
+3. Nippers to trim down the hoof wall
+4. Rasp to smooth out any jagged edges and make everything level
+5. (If shoeing the horse), apply the shoe you want
+6. Use a hammer to nail down the horse shoes
+D
+Profile Image
+
+Melbee
+Jun 23, 8:46 PM
+
+Horses can only wear one type of shoe at a time and can't have shoes put on if they're already wearing shoes. "This horse is already wearing shoes!"
+
+Additions if trimming is done INCORRECTLY:
+2. If the horse's shoes are not removed before attempting to start the trimming process, the player will not be able to trim their hooves at all and should receive a "This horse can't be trimmed yet" message.
+3. If the player uses the hoof knife, nippers, or rasp in the incorrect order, the horse should immediately be infected with a hoof bruise.
+4. If the player does not use a hammer at the end to nail down the shoes they want, the shoes will simply not apply.
+5. Horses should be trimmed every 25-30d. If they are trimmed too early (within 25d), they should immediately be infected with a hoof bruise. If the horse goes over 40d without a trim, they should immediately be infected with a hoof bruise. From day 30-40 without a trim, the horse should have symptoms of "Toe chipping, long toe, difficulty walking"
+D
+Profile Image
+
+Melbee
+Jun 23, 8:46 PM
+
+New Addition for Horseshoes/Vaccines:
+When clicking into empty air with a regular horse shoe or syringe item, a menu or chat box should pop up for the player to select what type of horse shoe or vaccine they want their item to be. This is mainly to help the survival players!
+
+New Commands
+/swem hv shoe (shoe) - VET KEY ONLY, gives the player the specified shoe they want (like the vaccines)
+/swem horse remove brand - OP ONLY, removes the brand from the horse
+/swem brand delete (brand) - OP ONLY, deletes a brand from the brand list completely
+D
+Profile Image
+
+Melbee
+Jun 23, 8:47 PM
+
+New Items:
+1. Pincers - VERY similar to the nippers but slightly more heavy duty
+2. Hammer

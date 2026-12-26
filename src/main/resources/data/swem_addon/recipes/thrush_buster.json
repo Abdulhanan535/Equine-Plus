@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    " C ",
+    "CBC",
+    " C "
+  ],
+  "key": {
+    "C": { "item": "minecraft:clay_ball" },
+    "B": { "item": "minecraft:glass_bottle" }
+  },
+  "result": {
+    "item": "swem_addon:thrush_buster",
+    "count": 1
+  }
+}

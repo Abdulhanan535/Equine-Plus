@@ -1,0 +1,44 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="swem_addon"
+version="${mod_version}"
+displayName="Equine+ - A SWEM Addon"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/equine-plus"
+credits="Developed by notmelbee, GojoSatoru, Abdul Hanan, and Aaliyan Khan. Special thanks to the SWEM team."
+authors="notmelbee, GojoSatoru, Abdul Hanan, Aaliyan Khan"
+mixins=[{config="swem_addon.mixins.json"}]
+description='''
+An expansive veterinary and care expansion for the Star Worm Equestrian Mod (SWEM). 
+
+Features:
+- Comprehensive Illness System: Horses can contract illnesses like EPM, Lyme Disease, White Line Disease, Laminitis, and Arthritis.
+- Medical Treatments: Diagnose with X-Rays, treat with Antibiotics, Anti-Inflammatories, Dewormers, Vaccines, and specialized tools.
+- Real-Time & In-Game Time Support: Configure treatments and aging to follow real-world calendar days or standard Minecraft ticks.
+- Grooming & Prevention: Use fly spray to prevent bugs, and specialized grooming tools to keep your horses healthy and clean.
+'''
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.swem_addon]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration
+
+[[dependencies.swem_addon]]
+    modId="jei"
+    mandatory=false
+    versionRange="[15.2,)"
+    ordering="NONE"
+    side="BOTH"

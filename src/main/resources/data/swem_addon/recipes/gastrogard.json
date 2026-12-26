@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    { "type": "swem_addon:crafting_enabled" }
+  ],
+  "pattern": [
+    "GSG"
+  ],
+  "key": {
+    "G": { "item": "minecraft:glow_berries" },
+    "S": { "item": "swem_addon:syringe" }
+  },
+  "result": {
+    "item": "swem_addon:gastrogard",
+    "count": 1
+  }
+}
